@@ -14,5 +14,10 @@ namespace GameLib.Core.Extensions
 		{
 			return (double)source;
 		}
+		
+		public static float ToFloat(this BigInteger source)
+		{
+			return (float)source;
+		}
 	}
 }
